@@ -1,0 +1,48 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.pul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #102e37;
+  animation: animatecolor 8s linear infinite;
+}
+@keyframes animatecolor {
+  100% {
+    filter: hue-rotate(360deg);
+  }
+}
+.pul .pulse {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background-color: #5e61a1;
+}
+.pul .pulse span {
+  height: 100%;
+  width: 100%;
+  opacity: 0.8;
+  position: absolute;
+  background-color: inherit;
+  border-radius: inherit;
+  animation: animatepulse 4s ease-out infinite;
+  animation-delay: calc(1s * var(--i));
+}
+@keyframes animatepulse {
+  100% {
+    opacity: 0;
+    scale: 2;
+  }
+}/*# sourceMappingURL=style.css.map */
